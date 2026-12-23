@@ -1,0 +1,152 @@
+// web font
+@import url('https://fonts.googleapis.com/css?family=Noto+Sans+KR:500&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Roboto&display=swap');
+
+@import './mixin';
+@import './variable';
+
+//global
+
+* {
+  font-family: 'Noto Sans KR', 'Roboto', sans-serif;
+}
+
+p {
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  padding: 0;
+  font-weight: 600;
+}
+
+ol, ul {
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  list-style: none;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1024px;
+  padding: 10px;
+}
+
+// -- flex
+
+.flex-layout {
+  &-wrap {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  &-nowrap {
+    display: flex;
+    flex-wrap: nowrap;
+  }
+}
+
+.row {
+  flex-direction: row;
+}
+
+.column {
+  flex-direction: column;
+}
+
+.align-item {
+  &-start {
+    align-items: flex-start;
+  }
+  &-center {
+    align-items: center;
+  }
+  &-end {
+    align-items: flex-end;
+  }
+}
+
+// flex-wrap: wrap 설정인 경우만 사용가능
+.align-content {
+  &-start {
+    align-content: flex-start;
+  }
+  &-center {
+    align-content: center;
+  }
+  &-end {
+    align-content: flex-end;
+  }
+  &-around {
+    align-content: space-around;
+  }
+  &-between {
+    align-content: space-between;
+  }
+}
+
+.justify-content {
+  &-start {
+    justify-content: flex-start;
+  }
+  &-center {
+    justify-content: center;
+  }
+  &-end {
+    justify-content: flex-end;
+  }
+  &-around {
+    justify-content: space-around;
+  }
+  &-between {
+    justify-content: space-between;
+  }
+}
+
+.col {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+}
+
+.col-auto {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: auto;
+}
+
+.col-6 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: 50%;
+}
+
+@media all and (max-width: 1024px){
+  .col-xs-12 {
+    flex-grow: 0;
+    flex-shrink: 1;
+    flex-basis: 100%;
+  }
+}
+
+// -- flex end
+
+
+.fade-enter-active, .fade-leave-active {
+  transition: opacity .5s;
+}
+.fade-enter, .fade-leave-to  {
+  opacity: 0;
+}
+
+
