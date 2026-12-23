@@ -25,7 +25,8 @@ const computedCityKr = computed(() => {
 const selectedCity = useSelectedCity()
 
 const handleSelect = (option: {label: string, value: string}) => {
-  selectedCity.value = cityKR.find(item => item.id === Number(option.value))!
+  const found = cityKR.find(item => item.id === Number(option.value))!
+  selectedCity.value = { ...found }
 }
 
 

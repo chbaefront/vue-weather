@@ -133,6 +133,18 @@ step 에 env 연결
 
 ---
 
+## 서버 캐시 및 API 요청 최적화 (2026-12-24)
+
+* **5일 예보 서버 캐시 핸들러 추가 (`server/api/forecast.get.ts`)**
+  * 기존에 클라이언트에서 OpenWeather API로 직접 호출하던 5일 예보(`/forecast`)를 Nitro `defineCachedEventHandler` 기반 서버 라우트(`/api/forecast`)로 전환했습니다.
+  * 현재 날씨(`/api/weather/weather`)와 동일하게 **5분 TTL(`maxAge: 300`) + SWR(`swr: true`, `staleMaxAge: 60`)** 캐싱을 적용해 외부 API 요청 횟수를 절감하고 빠른 응답을 제공합니다.
+* **도시별 캐시 키 분리 (`getKey: (event) => event.path`)**
+  * `lat`, `lon` 쿼리스트링이 포함된 `event.path`를 캐시 키로 명시해 각 도시(좌표)별로 서버 캐시가 정확하게 분리되도록 구성했습니다.
+* **중복 요청(이중 트리거) 제거 (`useFetch` `watch: false`)**
+  * `index.vue`의 `watchEffect`에서 `execute()`를 직접 호출하는 구조에 `useFetch`의 `watch: [selectedCity]`가 겹쳐 도시 선택 시 요청이 연달아 2번 발생하던 문제를 `watch: false` 설정으로 해결했습니다.
+
+---
+
 # Nuxt Minimal Starter
 
 - Nuxt 공식 문서: https://nuxt.com/docs/getting-started/introduction

@@ -34,10 +34,11 @@ const handleOptionClick = (targetOption: Option) => {
   <div class="relative" ref="containerRef">
     <div class="relative">
       <input
-          class="bg-gray-50 border border-gray-300 cursor-pointer outline-none py-2 px-4 text-sm rounded-md dark:bg-slate-700 dark:border-gray-600"
+          class="bg-gray-50 border border-gray-300 cursor-pointer outline-none py-2 px-4 text-sm rounded-md caret-transparent dark:bg-slate-700 dark:border-gray-600"
           :class="isOpen ? 'border-indigo-300 dark:border-indigo-500' : ''"
           type="text"
           readonly
+          tabindex="-1"
           :value="selectedOption ? selectedOption.label : ''"
           :placeholder="placeholder"
           @click="toggleDropdown"/>
@@ -46,7 +47,7 @@ const handleOptionClick = (targetOption: Option) => {
     </div>
     <ul v-if="isOpen"
         class="absolute left-0 right-0 z-10 mt-2 py-1 text-sm border border-gray-300 rounded-sm bg-white max-h-[250px] overflow-y-auto dark:bg-slate-800 dark:border-gray-600">
-      <li v-for="option in options" class="cursor-pointer py-1 px-4 hover:bg-gray-200 dark:hover:bg-slate-700"
+      <li v-for="option in options" class="cursor-pointer py-1 px-4 truncate hover:bg-gray-200 dark:hover:bg-slate-700"
           :class="selectedOption?.value === option.value ? 'bg-gray-200 dark:bg-slate-700': ''"
           @click="handleOptionClick(option)">
         {{ option.label }}

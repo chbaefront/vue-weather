@@ -1,17 +1,7 @@
 [
   {
     "id": 1832008,
-    "name": "Tokusan-ri",
-    "state": "",
-    "country": "KR",
-    "coord": {
-      "lon": 128.699997,
-      "lat": 35.133331
-    }
-  },
-  {
-    "id": 77,
-    "name": "Tokusan-ri(cached)",
+    "name": "덕산리(Tokusan-ri)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -21,7 +11,7 @@
   },
   {
     "id": 1832015,
-    "name": "Heunghae",
+    "name": "흥해(Heunghae)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -31,7 +21,7 @@
   },
   {
     "id": 1832157,
-    "name": "Reisui",
+    "name": "여수(Reisui)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -41,7 +31,7 @@
   },
   {
     "id": 1832215,
-    "name": "Yeonil",
+    "name": "연일(Yeonil)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -51,7 +41,7 @@
   },
   {
     "id": 1832257,
-    "name": "Neietsu",
+    "name": "영월(Neietsu)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -61,7 +51,7 @@
   },
   {
     "id": 1832384,
-    "name": "Eisen",
+    "name": "영주(Eisen)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -71,7 +61,7 @@
   },
   {
     "id": 1832427,
-    "name": "Yongin",
+    "name": "용인(Yongin)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -81,7 +71,7 @@
   },
   {
     "id": 1832501,
-    "name": "Yeonggwang",
+    "name": "영광(Yeonggwang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -91,7 +81,7 @@
   },
   {
     "id": 1832566,
-    "name": "Yeongdong",
+    "name": "영동(Yeongdong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -101,7 +91,7 @@
   },
   {
     "id": 1832663,
-    "name": "Yeongam-guncheong",
+    "name": "영암군청(Yeongam-guncheong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -111,7 +101,7 @@
   },
   {
     "id": 1832697,
-    "name": "Yeoncheon-gun",
+    "name": "연천군(Yeoncheon-gun)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -121,7 +111,7 @@
   },
   {
     "id": 1832743,
-    "name": "Yeoju",
+    "name": "여주(Yeoju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -131,7 +121,7 @@
   },
   {
     "id": 1832771,
-    "name": "Yesan",
+    "name": "예산(Yesan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -141,7 +131,7 @@
   },
   {
     "id": 1832798,
-    "name": "Yecheon",
+    "name": "예천(Yecheon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -151,7 +141,7 @@
   },
   {
     "id": 1832809,
-    "name": "Yangyang",
+    "name": "양양(Yangyang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -161,7 +151,7 @@
   },
   {
     "id": 1832828,
-    "name": "Yangsan",
+    "name": "양산(Yangsan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -171,7 +161,7 @@
   },
   {
     "id": 1832830,
-    "name": "Yangp'yŏng",
+    "name": "양평(Yangp'yŏng)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -181,7 +171,7 @@
   },
   {
     "id": 1832847,
-    "name": "Yangju",
+    "name": "양주(Yangju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -191,7 +181,7 @@
   },
   {
     "id": 1832909,
-    "name": "Yanggu",
+    "name": "양구(Yanggu)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -201,7 +191,7 @@
   },
   {
     "id": 1832973,
-    "name": "Yach’on",
+    "name": "야촌(Yach’on)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -211,7 +201,7 @@
   },
   {
     "id": 1833105,
-    "name": "Wŏnju",
+    "name": "원주(Wŏnju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -221,7 +211,7 @@
   },
   {
     "id": 1833466,
-    "name": "Wanju",
+    "name": "완주(Wanju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -231,7 +221,7 @@
   },
   {
     "id": 1833514,
-    "name": "Waegwan",
+    "name": "왜관(Waegwan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -241,7 +231,7 @@
   },
   {
     "id": 1833581,
-    "name": "Unsal-li",
+    "name": "운산리(Unsal-li)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -251,7 +241,7 @@
   },
   {
     "id": 1833702,
-    "name": "Umulmok",
+    "name": "우물목(Umulmok)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -261,7 +251,7 @@
   },
   {
     "id": 1833742,
-    "name": "Ulsan",
+    "name": "울산(Ulsan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -271,7 +261,7 @@
   },
   {
     "id": 1833763,
-    "name": "Ulchin",
+    "name": "울진(Ulchin)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -281,7 +271,7 @@
   },
   {
     "id": 1833788,
-    "name": "Uijeongbu-si",
+    "name": "의정부시(Uijeongbu-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -291,7 +281,7 @@
   },
   {
     "id": 1834885,
-    "name": "Tangjin",
+    "name": "당진(Tangjin)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -301,7 +291,7 @@
   },
   {
     "id": 1835096,
-    "name": "Taesal-li",
+    "name": "대산리(Taesal-li)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -311,7 +301,7 @@
   },
   {
     "id": 1835224,
-    "name": "Daejeon",
+    "name": "대전(Daejeon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -321,7 +311,7 @@
   },
   {
     "id": 1835327,
-    "name": "Daegu",
+    "name": "대구(Daegu)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -331,7 +321,7 @@
   },
   {
     "id": 1835447,
-    "name": "Boryeong",
+    "name": "보령(Boryeong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -341,7 +331,7 @@
   },
   {
     "id": 1835515,
-    "name": "T’aebaek",
+    "name": "태백(T’aebaek)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -351,7 +341,7 @@
   },
   {
     "id": 1835518,
-    "name": "Taian",
+    "name": "태안(Taian)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -361,7 +351,7 @@
   },
   {
     "id": 1835553,
-    "name": "Suwon",
+    "name": "수원(Suwon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -371,7 +361,7 @@
   },
   {
     "id": 1835648,
-    "name": "Suncheon",
+    "name": "순천(Suncheon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -381,7 +371,7 @@
   },
   {
     "id": 1835650,
-    "name": "Sunchang-chodeunghakgyo",
+    "name": "순창(Sunchang-chodeunghakgyo)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -391,7 +381,7 @@
   },
   {
     "id": 1835841,
-    "name": "Republic of Korea",
+    "name": "대한민국(Republic of Korea)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -401,7 +391,7 @@
   },
   {
     "id": 1835847,
-    "name": "Seoul",
+    "name": "서울(Seoul)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -411,7 +401,7 @@
   },
   {
     "id": 1835895,
-    "name": "Seosan",
+    "name": "서산(Seosan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -421,7 +411,7 @@
   },
   {
     "id": 1835967,
-    "name": "Jenzan",
+    "name": "선산(Jenzan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -431,7 +421,7 @@
   },
   {
     "id": 1836034,
-    "name": "Seisan-ri",
+    "name": "서산리(Seisan-ri)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -441,7 +431,7 @@
   },
   {
     "id": 1836164,
-    "name": "Songjeong",
+    "name": "송정(Songjeong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -451,7 +441,7 @@
   },
   {
     "id": 1836208,
-    "name": "Seonghwan",
+    "name": "성환(Seonghwan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -461,7 +451,7 @@
   },
   {
     "id": 1836553,
-    "name": "Sokcho",
+    "name": "속초(Sokcho)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -471,7 +461,7 @@
   },
   {
     "id": 1837055,
-    "name": "Yongsan",
+    "name": "용산(Yongsan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -481,7 +471,7 @@
   },
   {
     "id": 1837217,
-    "name": "Sinch’ŏn-dong",
+    "name": "신천동(Sinch’ŏn-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -491,7 +481,7 @@
   },
   {
     "id": 1837640,
-    "name": "Sangok",
+    "name": "상옥(Sangok)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -501,7 +491,7 @@
   },
   {
     "id": 1837660,
-    "name": "Sang-ni",
+    "name": "상리(Sang-ni)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -511,7 +501,7 @@
   },
   {
     "id": 1837706,
-    "name": "Sangju",
+    "name": "상주(Sangju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -521,7 +511,7 @@
   },
   {
     "id": 1838069,
-    "name": "Santyoku",
+    "name": "삼척(Santyoku)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -531,7 +521,7 @@
   },
   {
     "id": 1838294,
-    "name": "Shisen",
+    "name": "사천(Shisen)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -541,7 +531,7 @@
   },
   {
     "id": 1838343,
-    "name": "Pyeongtaek",
+    "name": "평택(Pyeongtaek)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -551,7 +541,7 @@
   },
   {
     "id": 1838431,
-    "name": "Pyeong",
+    "name": "평택(Pyeong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -561,7 +551,7 @@
   },
   {
     "id": 1838508,
-    "name": "Buyeo",
+    "name": "부여(Buyeo)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -571,7 +561,7 @@
   },
   {
     "id": 1838519,
-    "name": "Busan",
+    "name": "부산(Busan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -581,7 +571,7 @@
   },
   {
     "id": 1838716,
-    "name": "Bucheon-si",
+    "name": "부천시(Bucheon-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -591,7 +581,7 @@
   },
   {
     "id": 1838722,
-    "name": "Puan",
+    "name": "부안(Puan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -601,7 +591,7 @@
   },
   {
     "id": 1838740,
-    "name": "Boseong",
+    "name": "보성(Boseong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -611,7 +601,7 @@
   },
   {
     "id": 1839011,
-    "name": "Beolgyo",
+    "name": "벌교(Beolgyo)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -621,7 +611,7 @@
   },
   {
     "id": 1839071,
-    "name": "Pohang",
+    "name": "포항(Pohang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -631,7 +621,7 @@
   },
   {
     "id": 1839652,
-    "name": "Osan",
+    "name": "오산(Osan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -641,7 +631,7 @@
   },
   {
     "id": 1839726,
-    "name": "Asan",
+    "name": "아산(Asan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -651,7 +641,7 @@
   },
   {
     "id": 1839873,
-    "name": "Okcheon",
+    "name": "옥천(Okcheon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -661,7 +651,7 @@
   },
   {
     "id": 1840179,
-    "name": "Kosong",
+    "name": "강원 고성(Kosong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -671,7 +661,7 @@
   },
   {
     "id": 1840211,
-    "name": "Nonsan",
+    "name": "논산(Nonsan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -681,7 +671,7 @@
   },
   {
     "id": 1840377,
-    "name": "Namyang",
+    "name": "남양(Namyang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -691,7 +681,7 @@
   },
   {
     "id": 1840379,
-    "name": "Nangen",
+    "name": "남원(Nangen)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -701,7 +691,7 @@
   },
   {
     "id": 1840421,
-    "name": "Namp’o-ri",
+    "name": "남포리(Namp’o-ri)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -711,7 +701,7 @@
   },
   {
     "id": 1840454,
-    "name": "Namhae",
+    "name": "남해(Namhae)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -721,7 +711,7 @@
   },
   {
     "id": 1840536,
-    "name": "Naju",
+    "name": "나주(Naju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -731,7 +721,7 @@
   },
   {
     "id": 1840862,
-    "name": "Munsan",
+    "name": "문산(Munsan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -741,7 +731,7 @@
   },
   {
     "id": 1840886,
-    "name": "Mungyeong",
+    "name": "문경(Mungyeong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -751,7 +741,7 @@
   },
   {
     "id": 1840898,
-    "name": "Paju",
+    "name": "파주(Paju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -761,7 +751,7 @@
   },
   {
     "id": 1840942,
-    "name": "Muju",
+    "name": "무주(Muju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -771,7 +761,7 @@
   },
   {
     "id": 1840982,
-    "name": "Muan",
+    "name": "무안(Muan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -781,7 +771,7 @@
   },
   {
     "id": 1841066,
-    "name": "Mokpo",
+    "name": "목포(Mokpo)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -791,7 +781,7 @@
   },
   {
     "id": 1841149,
-    "name": "Miryang",
+    "name": "밀양(Miryang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -801,7 +791,7 @@
   },
   {
     "id": 1841245,
-    "name": "Masan",
+    "name": "마산(Masan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -811,7 +801,7 @@
   },
   {
     "id": 1841597,
-    "name": "Gyeongsangbuk-do",
+    "name": "경상북도(Gyeongsangbuk-do)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -821,7 +811,7 @@
   },
   {
     "id": 1841598,
-    "name": "Gyeongsan-si",
+    "name": "경산시(Gyeongsan-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -831,7 +821,7 @@
   },
   {
     "id": 1841603,
-    "name": "Gyeongju",
+    "name": "경주(Gyeongju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -841,7 +831,7 @@
   },
   {
     "id": 1841610,
-    "name": "Gyeonggi-do",
+    "name": "경기도(Gyeonggi-do)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -851,7 +841,7 @@
   },
   {
     "id": 1841775,
-    "name": "Kwangyang",
+    "name": "광양(Kwangyang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -861,7 +851,7 @@
   },
   {
     "id": 1841808,
-    "name": "Gwangju",
+    "name": "광주(Gwangju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -871,7 +861,7 @@
   },
   {
     "id": 1841909,
-    "name": "Gwacheon",
+    "name": "과천(Gwacheon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -881,7 +871,7 @@
   },
   {
     "id": 1841919,
-    "name": "Kuwaegwan",
+    "name": "구왜관(Kuwaegwan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -891,7 +881,7 @@
   },
   {
     "id": 1841976,
-    "name": "Kurye",
+    "name": "구례(Kurye)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -901,7 +891,7 @@
   },
   {
     "id": 1841988,
-    "name": "Guri-si",
+    "name": "구리시(Guri-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -911,7 +901,7 @@
   },
   {
     "id": 1842016,
-    "name": "Kunwi",
+    "name": "군위(Kunwi)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -921,7 +911,7 @@
   },
   {
     "id": 1842025,
-    "name": "Gunsan",
+    "name": "군산(Gunsan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -931,7 +921,7 @@
   },
   {
     "id": 1842030,
-    "name": "Gunpo",
+    "name": "군포(Gunpo)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -941,7 +931,7 @@
   },
   {
     "id": 1842153,
-    "name": "Kinzan",
+    "name": "금산(Kinzan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -951,7 +941,7 @@
   },
   {
     "id": 1842225,
-    "name": "Gumi",
+    "name": "구미(Gumi)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -961,7 +951,7 @@
   },
   {
     "id": 1842485,
-    "name": "Goyang-si",
+    "name": "고양시(Goyang-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -971,7 +961,7 @@
   },
   {
     "id": 1842518,
-    "name": "Goseong",
+    "name": "경남 고성(Goseong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -981,7 +971,7 @@
   },
   {
     "id": 1842559,
-    "name": "Koryŏng",
+    "name": "고령(Koryŏng)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -991,7 +981,7 @@
   },
   {
     "id": 1842616,
-    "name": "Gongju",
+    "name": "공주(Gongju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1001,7 +991,7 @@
   },
   {
     "id": 1842754,
-    "name": "Kyosai",
+    "name": "거제(Kyosai)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1011,7 +1001,7 @@
   },
   {
     "id": 1842781,
-    "name": "Koyo",
+    "name": "고흥(Koyo)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1021,7 +1011,7 @@
   },
   {
     "id": 1842800,
-    "name": "Koesan",
+    "name": "괴산(Koesan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1031,7 +1021,7 @@
   },
   {
     "id": 1842859,
-    "name": "Koch'ang",
+    "name": "고창(Koch'ang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1041,7 +1031,7 @@
   },
   {
     "id": 1842936,
-    "name": "Gimpo-si",
+    "name": "김포시(Gimpo-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1051,7 +1041,7 @@
   },
   {
     "id": 1842939,
-    "name": "Kimje",
+    "name": "김제(Kimje)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1061,7 +1051,7 @@
   },
   {
     "id": 1842943,
-    "name": "Kimhae",
+    "name": "김해(Kimhae)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1071,7 +1061,7 @@
   },
   {
     "id": 1842944,
-    "name": "Gimcheon",
+    "name": "김천(Gimcheon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1081,7 +1071,7 @@
   },
   {
     "id": 1842966,
-    "name": "Gijang",
+    "name": "기장(Gijang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1091,7 +1081,7 @@
   },
   {
     "id": 1843082,
-    "name": "Gapyeong",
+    "name": "가평(Gapyeong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1101,7 +1091,7 @@
   },
   {
     "id": 1843125,
-    "name": "Gangwon-do",
+    "name": "강원도(Gangwon-do)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1111,7 +1101,7 @@
   },
   {
     "id": 1843137,
-    "name": "Gangneung",
+    "name": "강릉(Gangneung)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1121,7 +1111,7 @@
   },
   {
     "id": 1843163,
-    "name": "Ganghwa-gun",
+    "name": "강화군(Ganghwa-gun)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1131,7 +1121,7 @@
   },
   {
     "id": 1843491,
-    "name": "Iksan",
+    "name": "익산(Iksan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1141,7 +1131,7 @@
   },
   {
     "id": 1843495,
-    "name": "Ipyang-ni",
+    "name": "입양리(Ipyang-ni)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1151,7 +1141,7 @@
   },
   {
     "id": 1843502,
-    "name": "Ipseokdong",
+    "name": "입석동(Ipseokdong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1161,7 +1151,7 @@
   },
   {
     "id": 1843542,
-    "name": "Inje",
+    "name": "인제(Inje)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1171,7 +1161,7 @@
   },
   {
     "id": 1843561,
-    "name": "Incheon",
+    "name": "인천(Incheon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1181,7 +1171,7 @@
   },
   {
     "id": 1843585,
-    "name": "Imsil",
+    "name": "임실(Imsil)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1191,7 +1181,7 @@
   },
   {
     "id": 1843702,
-    "name": "Icheon-si",
+    "name": "이천시(Icheon-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1201,7 +1191,7 @@
   },
   {
     "id": 1843841,
-    "name": "Hwasun",
+    "name": "화순(Hwasun)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1211,7 +1201,7 @@
   },
   {
     "id": 1843847,
-    "name": "Hwaseong-si",
+    "name": "화성시(Hwaseong-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1221,7 +1211,7 @@
   },
   {
     "id": 1843880,
-    "name": "Hwapyeongri",
+    "name": "화평리(Hwapyeongri)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1231,7 +1221,7 @@
   },
   {
     "id": 1844045,
-    "name": "Hwacheon",
+    "name": "화천(Hwacheon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1241,7 +1231,7 @@
   },
   {
     "id": 1844088,
-    "name": "Hŭngjŏn",
+    "name": "흥전(Hŭngjŏn)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1251,7 +1241,7 @@
   },
   {
     "id": 1844106,
-    "name": "Kulgwan-dong",
+    "name": "굴관동(Kulgwan-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1261,7 +1251,7 @@
   },
   {
     "id": 1844174,
-    "name": "Hongseong",
+    "name": "홍성(Hongseong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1271,7 +1261,7 @@
   },
   {
     "id": 1844191,
-    "name": "Hongch’ŏn",
+    "name": "홍천(Hongch’ŏn)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1281,7 +1271,7 @@
   },
   {
     "id": 1844308,
-    "name": "Hayang",
+    "name": "하양(Hayang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1291,7 +1281,7 @@
   },
   {
     "id": 1844533,
-    "name": "Hamyang",
+    "name": "함양(Hamyang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1301,7 +1291,7 @@
   },
   {
     "id": 1844539,
-    "name": "Hampyeongsaengtaegongwon",
+    "name": "함평(Hampyeongsaengtaegongwon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1311,7 +1301,7 @@
   },
   {
     "id": 1844751,
-    "name": "Haenam",
+    "name": "해남(Haenam)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1321,7 +1311,7 @@
   },
   {
     "id": 1844788,
-    "name": "Hadong-eup Samuso",
+    "name": "하동읍(Hadong-eup Samuso)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1331,7 +1321,7 @@
   },
   {
     "id": 1844954,
-    "name": "Jungpyong",
+    "name": "증평(Jungpyong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1341,7 +1331,7 @@
   },
   {
     "id": 1845033,
-    "name": "Chungju",
+    "name": "충주(Chungju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1351,7 +1341,7 @@
   },
   {
     "id": 1845105,
-    "name": "Chungcheongnam-do",
+    "name": "충청남도(Chungcheongnam-do)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1361,7 +1351,7 @@
   },
   {
     "id": 1845106,
-    "name": "Chungcheongbuk-do",
+    "name": "충청북도(Chungcheongbuk-do)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1371,7 +1361,7 @@
   },
   {
     "id": 1845136,
-    "name": "Chuncheon",
+    "name": "춘천(Chuncheon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1381,7 +1371,7 @@
   },
   {
     "id": 1845275,
-    "name": "Chuja-ri",
+    "name": "추자리(Chuja-ri)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1391,7 +1381,7 @@
   },
   {
     "id": 1845457,
-    "name": "Jeonju",
+    "name": "전주(Jeonju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1401,7 +1391,7 @@
   },
   {
     "id": 1845519,
-    "name": "Cheongsong gun",
+    "name": "청송군(Cheongsong gun)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1411,7 +1401,7 @@
   },
   {
     "id": 1845585,
-    "name": "Ch’ŏngnim",
+    "name": "청림(Ch’ŏngnim)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1421,7 +1411,7 @@
   },
   {
     "id": 1845604,
-    "name": "Cheongju-si",
+    "name": "청주시(Cheongju-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1431,7 +1421,7 @@
   },
   {
     "id": 1845759,
-    "name": "Cheonan",
+    "name": "천안(Cheonan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1441,7 +1431,7 @@
   },
   {
     "id": 1845788,
-    "name": "Jeollanam-do",
+    "name": "전라남도(Jeollanam-do)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1451,7 +1441,7 @@
   },
   {
     "id": 1845789,
-    "name": "Jeollabuk-do",
+    "name": "전라북도(Jeollabuk-do)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1461,7 +1451,7 @@
   },
   {
     "id": 1846052,
-    "name": "Chinju",
+    "name": "진주(Chinju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1471,7 +1461,7 @@
   },
   {
     "id": 1846069,
-    "name": "Chinhae",
+    "name": "진해(Chinhae)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1481,7 +1471,7 @@
   },
   {
     "id": 1846095,
-    "name": "Chinch'ŏn",
+    "name": "진천(Chinch'ŏn)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1491,7 +1481,7 @@
   },
   {
     "id": 1846114,
-    "name": "Jinan-gun",
+    "name": "진안군(Jinan-gun)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1501,7 +1491,7 @@
   },
   {
     "id": 1846149,
-    "name": "Shitsukoku",
+    "name": "칠곡(Shitsukoku)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1511,7 +1501,7 @@
   },
   {
     "id": 1846265,
-    "name": "Jeju-do",
+    "name": "제주도(Jeju-do)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1521,7 +1511,7 @@
   },
   {
     "id": 1846266,
-    "name": "Jeju City",
+    "name": "제주시(Jeju City)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1531,7 +1521,7 @@
   },
   {
     "id": 1846278,
-    "name": "Teisen",
+    "name": "제천(Teisen)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1541,7 +1531,7 @@
   },
   {
     "id": 1846326,
-    "name": "Changwon",
+    "name": "창원(Changwon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1551,7 +1541,7 @@
   },
   {
     "id": 1846355,
-    "name": "Changsu",
+    "name": "장수(Changsu)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1561,7 +1551,7 @@
   },
   {
     "id": 1846430,
-    "name": "Changp’o",
+    "name": "창포(Changp’o)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1571,7 +1561,7 @@
   },
   {
     "id": 1846589,
-    "name": "Janggol",
+    "name": "장골(Janggol)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1581,7 +1571,7 @@
   },
   {
     "id": 1846735,
-    "name": "Jamwon-dong",
+    "name": "잠원동(Jamwon-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1591,7 +1581,7 @@
   },
   {
     "id": 1846898,
-    "name": "Anyang-si",
+    "name": "안양시(Anyang-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1601,7 +1591,7 @@
   },
   {
     "id": 1846912,
-    "name": "Anseong",
+    "name": "안성(Anseong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1611,7 +1601,7 @@
   },
   {
     "id": 1846918,
-    "name": "Ansan-si",
+    "name": "안산시(Ansan-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1621,7 +1611,7 @@
   },
   {
     "id": 1846986,
-    "name": "Andong",
+    "name": "안동(Andong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1631,7 +1621,7 @@
   },
   {
     "id": 1847050,
-    "name": "Gaigeturi",
+    "name": "애월(Gaigeturi)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1641,7 +1631,7 @@
   },
   {
     "id": 1882056,
-    "name": "Sinhyeon",
+    "name": "신현(Sinhyeon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1651,7 +1641,7 @@
   },
   {
     "id": 1883978,
-    "name": "Buyeondong",
+    "name": "부연동(Buyeondong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1661,7 +1651,7 @@
   },
   {
     "id": 1884249,
-    "name": "Kangp’o-ri",
+    "name": "강포리(Kangp’o-ri)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1671,7 +1661,7 @@
   },
   {
     "id": 1885994,
-    "name": "Songch’ŏni-dong",
+    "name": "송천동(Songch’ŏni-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1681,7 +1671,7 @@
   },
   {
     "id": 1886130,
-    "name": "Sŏnyŏl-li",
+    "name": "선연리(Sŏnyŏl-li)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1691,7 +1681,7 @@
   },
   {
     "id": 1886598,
-    "name": "Yŏnmu",
+    "name": "연무(Yŏnmu)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1701,7 +1691,7 @@
   },
   {
     "id": 1886748,
-    "name": "Unam-ni",
+    "name": "운암리(Unam-ni)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1711,7 +1701,7 @@
   },
   {
     "id": 1890085,
-    "name": "Tangp’yŏng",
+    "name": "당평(Tangp’yŏng)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1721,7 +1711,7 @@
   },
   {
     "id": 1892823,
-    "name": "Tonghae",
+    "name": "동해(Tonghae)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1731,7 +1721,7 @@
   },
   {
     "id": 1895287,
-    "name": "Sŏnbawi",
+    "name": "선바위(Sŏnbawi)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1741,7 +1731,7 @@
   },
   {
     "id": 1896953,
-    "name": "Pubal",
+    "name": "부발(Pubal)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1751,7 +1741,7 @@
   },
   {
     "id": 1897000,
-    "name": "Seongnam-si",
+    "name": "성남시(Seongnam-si)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1761,7 +1751,7 @@
   },
   {
     "id": 1897007,
-    "name": "Hanam",
+    "name": "하남(Hanam)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1771,7 +1761,7 @@
   },
   {
     "id": 1897118,
-    "name": "Hwado",
+    "name": "화도(Hwado)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1781,7 +1771,7 @@
   },
   {
     "id": 1897122,
-    "name": "Namyangju",
+    "name": "남양주(Namyangju)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1791,7 +1781,7 @@
   },
   {
     "id": 1902028,
-    "name": "Gyeongsangnam-do",
+    "name": "경상남도(Gyeongsangnam-do)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1801,7 +1791,7 @@
   },
   {
     "id": 1912205,
-    "name": "Ungsang",
+    "name": "웅상(Ungsang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1811,7 +1801,7 @@
   },
   {
     "id": 1912209,
-    "name": "Wabu",
+    "name": "와부(Wabu)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1821,7 +1811,7 @@
   },
   {
     "id": 1925936,
-    "name": "Naesŏ",
+    "name": "내서(Naesŏ)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1831,7 +1821,7 @@
   },
   {
     "id": 1925943,
-    "name": "Hwawŏn",
+    "name": "화원(Hwawŏn)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1841,7 +1831,7 @@
   },
   {
     "id": 1930831,
-    "name": "T’aep’ong-dong",
+    "name": "태평동(T’aep’ong-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1851,7 +1841,7 @@
   },
   {
     "id": 1948005,
-    "name": "Kwangmyŏng",
+    "name": "광명(Kwangmyŏng)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1861,7 +1851,7 @@
   },
   {
     "id": 1949757,
-    "name": "Kŏje",
+    "name": "거제(Kŏje)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1871,7 +1861,7 @@
   },
   {
     "id": 1979031,
-    "name": "Seolman",
+    "name": "설만(Seolman)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1881,7 +1871,7 @@
   },
   {
     "id": 6367618,
-    "name": "Myŏngwŏli-ri",
+    "name": "명월리(Myŏngwŏli-ri)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1891,7 +1881,7 @@
   },
   {
     "id": 6367665,
-    "name": "Paemŏri",
+    "name": "패머리(Paemŏri)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1901,7 +1891,7 @@
   },
   {
     "id": 6367745,
-    "name": "Ot’ani-ri",
+    "name": "오탄리(Ot’ani-ri)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1911,7 +1901,7 @@
   },
   {
     "id": 6395804,
-    "name": "Sinan",
+    "name": "신안(Sinan)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1921,7 +1911,7 @@
   },
   {
     "id": 6398879,
-    "name": "Anbaeteo",
+    "name": "안배터(Anbaeteo)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1931,7 +1921,7 @@
   },
   {
     "id": 6571507,
-    "name": "Samjeon-dong",
+    "name": "삼전동(Samjeon-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1941,7 +1931,7 @@
   },
   {
     "id": 6573030,
-    "name": "Namhyang-dong",
+    "name": "남향동(Namhyang-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1951,7 +1941,7 @@
   },
   {
     "id": 6573457,
-    "name": "Wonteo",
+    "name": "원터(Wonteo)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1961,7 +1951,7 @@
   },
   {
     "id": 6573747,
-    "name": "Dongjinwon",
+    "name": "동진원(Dongjinwon)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1971,7 +1961,7 @@
   },
   {
     "id": 6575423,
-    "name": "Haejeong",
+    "name": "해정(Haejeong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1981,7 +1971,7 @@
   },
   {
     "id": 6575822,
-    "name": "Sangdeok",
+    "name": "상덕(Sangdeok)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -1991,7 +1981,7 @@
   },
   {
     "id": 6575866,
-    "name": "Samga-dong",
+    "name": "삼가동(Samga-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2001,7 +1991,7 @@
   },
   {
     "id": 6575883,
-    "name": "Seryui-dong",
+    "name": "세류동(Seryui-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2011,7 +2001,7 @@
   },
   {
     "id": 6575891,
-    "name": "Yeongtongi-dong",
+    "name": "영통동(Yeongtongi-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2021,7 +2011,7 @@
   },
   {
     "id": 6576320,
-    "name": "Subu-mal",
+    "name": "수부말(Subu-mal)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2031,7 +2021,7 @@
   },
   {
     "id": 6794156,
-    "name": "Hup’yŏng",
+    "name": "후평(Hup’yŏng)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2041,7 +2031,7 @@
   },
   {
     "id": 6794644,
-    "name": "Oegeomusil",
+    "name": "외거무실(Oegeomusil)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2051,7 +2041,7 @@
   },
   {
     "id": 6795865,
-    "name": "Panghak-tong",
+    "name": "방학동(Panghak-tong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2061,7 +2051,7 @@
   },
   {
     "id": 6795956,
-    "name": "Pŏdŭlbat",
+    "name": "버들밭(Pŏdŭlbat)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2071,7 +2061,7 @@
   },
   {
     "id": 6799737,
-    "name": "Hwangmae",
+    "name": "황매(Hwangmae)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2081,7 +2071,7 @@
   },
   {
     "id": 6800035,
-    "name": "Banpobondong",
+    "name": "반포본동(Banpobondong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2091,7 +2081,7 @@
   },
   {
     "id": 6800397,
-    "name": "P’ungnap-tong",
+    "name": "풍납동(P’ungnap-tong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2101,7 +2091,7 @@
   },
   {
     "id": 6800516,
-    "name": "Kŭmhosamga-dong",
+    "name": "금호삼가동(Kŭmhosamga-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2111,7 +2101,7 @@
   },
   {
     "id": 6800746,
-    "name": "Kwanghŭi-dong",
+    "name": "광희동(Kwanghŭi-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2121,7 +2111,7 @@
   },
   {
     "id": 6800892,
-    "name": "Sup’yŏng-dong",
+    "name": "수평동(Sup’yŏng-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2131,7 +2121,7 @@
   },
   {
     "id": 6801953,
-    "name": "Ganeung i dong",
+    "name": "가능2동(Ganeung i dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2141,7 +2131,7 @@
   },
   {
     "id": 6802827,
-    "name": "Goenae",
+    "name": "괴내(Goenae)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2151,7 +2141,7 @@
   },
   {
     "id": 6803229,
-    "name": "Misa-ch’on",
+    "name": "미사천(Misa-ch’on)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2161,7 +2151,7 @@
   },
   {
     "id": 6808346,
-    "name": "Chaen-mal",
+    "name": "챈말(Chaen-mal)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2171,7 +2161,7 @@
   },
   {
     "id": 6811761,
-    "name": "Wŏnsŏngil-tong",
+    "name": "원성1동(Wŏnsŏngil-tong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2181,7 +2171,7 @@
   },
   {
     "id": 6812754,
-    "name": "Angol",
+    "name": "안골(Angol)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2191,7 +2181,7 @@
   },
   {
     "id": 6812988,
-    "name": "Anteo",
+    "name": "안터(Anteo)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2201,7 +2191,7 @@
   },
   {
     "id": 6816630,
-    "name": "Beodang",
+    "name": "버당(Beodang)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2211,7 +2201,7 @@
   },
   {
     "id": 6877998,
-    "name": "Yonghŭng",
+    "name": "용흥(Yonghŭng)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2221,7 +2211,7 @@
   },
   {
     "id": 6887688,
-    "name": "Gueongmal",
+    "name": "구엉말(Gueongmal)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2231,7 +2221,7 @@
   },
   {
     "id": 6890843,
-    "name": "Chogok",
+    "name": "초곡(Chogok)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2241,7 +2231,7 @@
   },
   {
     "id": 6891973,
-    "name": "P’yŏngsŏng",
+    "name": "평성(P’yŏngsŏng)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2251,7 +2241,7 @@
   },
   {
     "id": 6895286,
-    "name": "Utt’ŏ-gol",
+    "name": "웃덕골(Utt’ŏ-gol)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2261,7 +2251,7 @@
   },
   {
     "id": 6897324,
-    "name": "Chungang-dong",
+    "name": "중앙동(Chungang-dong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2271,7 +2261,7 @@
   },
   {
     "id": 6901961,
-    "name": "Chidong-gol",
+    "name": "치동골(Chidong-gol)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2281,7 +2271,7 @@
   },
   {
     "id": 6901967,
-    "name": "Ugok",
+    "name": "우곡(Ugok)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2291,7 +2281,7 @@
   },
   {
     "id": 6903078,
-    "name": "Changnyeong",
+    "name": "창녕(Changnyeong)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2301,7 +2291,7 @@
   },
   {
     "id": 7588425,
-    "name": "Changsal-li",
+    "name": "창산리(Changsal-li)",
     "state": "",
     "country": "KR",
     "coord": {
@@ -2311,7 +2301,7 @@
   },
   {
     "id": 7588461,
-    "name": "Jangjolli",
+    "name": "장졸리(Jangjolli)",
     "state": "",
     "country": "KR",
     "coord": {

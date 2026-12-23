@@ -9,4 +9,6 @@ export type City = {
     };
 }
 
-export const useSelectedCity = () => useState<City | null>('selectedCity', () => null)
+const KEY = 'selectedCity';
+
+export const useSelectedCity = () => useState<City | null>(KEY, () => null)
