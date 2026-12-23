@@ -24,7 +24,7 @@ export default new Vuex.Store({
   },
   getters: {
     getTitle: function (state) {
-      return state.titleString + ' (Made by phpbae)'
+      return state.titleString
     },
     getApiId: function (state) {
       return state.apiId
