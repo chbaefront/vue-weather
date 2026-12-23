@@ -21,7 +21,7 @@ Vue 2 초기 버전부터 Vue 3(Vite), Nuxt 4까지 이어져 온 **OpenWeatherM
 * **`v1`** — Vue 2 입문 단계로, 단일 컴포넌트(`Weather.vue`)와 `store.js`에 UI·상태·Axios 호출을 함께 작성하며 Vue CLI 2, Vuex, Vue Router, Vuetify의 기본 동작을 학습했습니다.
 * **`v2`** — `containers/`와 `components/`(Functional Component 포함)로 역할을 분리하고, Vuex 모듈화·`mixins/`·`filters/`·`plugins/` 패턴을 적용하며 5일 예보와 ApexCharts 시각화를 도입했습니다.
 * **`v3`** — Vue 3 Composition API(`<script setup>`)·TypeScript·Vite로 전환하고, `apis/`(Repository)·`hooks/`·Pinia·TanStack Vue Query를 도입해 서버 상태와 UI 로직을 명확히 분리했습니다.
-* **`nuxt4-v1`** — Nuxt 4 풀스택 구조(`app/`·`server/api/`·`shared/`)로 확장해 API 호출을 서버 라우트로 프록시하고 Nitro `cachedEventHandler`(SWR) 기반 서버 캐싱을 적용했으며, Tailwind CSS 4와 Playwright(POM) E2E 테스트·GitHub Actions CI/CD 자동 배포까지 구축했습니다.
+* **`nuxt4-v1`** — Nuxt 4 풀스택 구조(`app/`·`server/api/`·`shared/`)로 확장해 API 호출을 서버 라우트로 프록시했습니다. 시시각각 바뀌지 않는 날씨 데이터 특성을 고려해 Nitro `cachedEventHandler`(5분 TTL, SWR) 기반 서버 캐싱을 적용해 외부 OpenWeather API 요청 횟수를 절감했고, Tailwind CSS 4·Playwright(POM) E2E 테스트·GitHub Actions CI/CD 자동 배포까지 구축했습니다.
 
 ---
 
