@@ -12,7 +12,7 @@ Vue 2 초기 버전부터 Vue 3(Vite), Nuxt 4까지 이어져 온 **OpenWeatherM
 | [`v1/`](./v1) | `vue-weather` | Vue 2.5, Vuetify 1, Vuex 3, Vue Router 3, Webpack 3, Express | `npm` | 아카이브 |
 | [`v2/`](./v2) | `vue-weather-v2` | Vue 2.6, Vue CLI 3, Vuex 3, Vue Router 3, ApexCharts, Sass | `npm` | 아카이브 |
 | [`v3/`](./v3) | `vue-weather-v3` | Vue 3.2, TypeScript, Vite 4, Pinia, TanStack Vue Query, ApexCharts | `npm` | 아카이브 |
-| [`nuxt4-v1/`](./nuxt4-v1) | `nuxt4-weather` | Nuxt 4.2, Vue 3.5, Tailwind CSS 4, ApexCharts, Playwright | `pnpm` | [Vercel](https://nuxt4-weather.vercel.app/) |
+| [`nuxt4-v1/`](./nuxt4-v1) | `nuxt4-weather` | Nuxt 4.2, Vue 3.5, Tailwind CSS 4, ApexCharts, Playwright | `pnpm` | [Vercel](https://nuxt4-v1.vercel.app/) |
 
 ---
 
@@ -123,7 +123,7 @@ pnpm build
 
 ## Vercel 배포 설정 (`nuxt4-v1`)
 
-현재 프로덕션 배포는 `nuxt4-v1`만 유지합니다 ([https://nuxt4-weather.vercel.app/](https://nuxt4-weather.vercel.app/)).
+현재 프로덕션 배포는 `nuxt4-v1`만 유지합니다 ([https://nuxt4-v1.vercel.app/](https://nuxt4-v1.vercel.app/)).
 
 1. Vercel 프로젝트의 **Settings → Git**에서 `vue-weather` 저장소 연결
 2. **Settings → Build and Deployment → Root Directory**를 `nuxt4-v1`로 지정

@@ -7,7 +7,7 @@
 Nuxt와 Vue를 오랜만에 다시 써보고 싶어서 진행한 토이 프로젝트입니다.  
 Vercel에 배포되어 있고, GitHub Actions로 CI 이후 자동 배포되도록 구성했습니다.
 
-- 배포 주소: https://nuxt4-weather.vercel.app/
+- 배포 주소: https://nuxt4-v1.vercel.app/
 
 - 주요 설정
   - CI: GitHub Actions
