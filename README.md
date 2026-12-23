@@ -7,12 +7,12 @@ Vue 2 초기 버전부터 Vue 3(Vite), Nuxt 4까지 이어져 온 **OpenWeatherM
 
 ## 프로젝트 구성 (Evolution)
 
-| 디렉토리 | 기존 저장소 | 주요 기술 스택 | 패키지 매니저 |
-| :--- | :--- | :--- | :---: |
-| [`v1/`](./v1) | `vue-weather` | Vue 2.5, Vuetify 1, Vuex 3, Vue Router 3, Webpack 3, Express | `npm` |
-| [`v2/`](./v2) | `vue-weather-v2` | Vue 2.6, Vue CLI 3, Vuex 3, Vue Router 3, ApexCharts, Sass | `npm` |
-| [`v3/`](./v3) | `vue-weather-v3` | Vue 3.2, TypeScript, Vite 4, Pinia, TanStack Vue Query, ApexCharts | `npm` |
-| [`nuxt4-v1/`](./nuxt4-v1) | `nuxt4-weather` | Nuxt 4.2, Vue 3.5, Tailwind CSS 4, ApexCharts, Playwright | `pnpm` |
+| 디렉토리 | 기존 저장소 | 주요 기술 스택 | 패키지 매니저 | 배포 |
+| :--- | :--- | :--- | :---: | :---: |
+| [`v1/`](./v1) | `vue-weather` | Vue 2.5, Vuetify 1, Vuex 3, Vue Router 3, Webpack 3, Express | `npm` | 아카이브 |
+| [`v2/`](./v2) | `vue-weather-v2` | Vue 2.6, Vue CLI 3, Vuex 3, Vue Router 3, ApexCharts, Sass | `npm` | 아카이브 |
+| [`v3/`](./v3) | `vue-weather-v3` | Vue 3.2, TypeScript, Vite 4, Pinia, TanStack Vue Query, ApexCharts | `npm` | 아카이브 |
+| [`nuxt4-v1/`](./nuxt4-v1) | `nuxt4-weather` | Nuxt 4.2, Vue 3.5, Tailwind CSS 4, ApexCharts, Playwright | `pnpm` | [Vercel](https://nuxt4-weather.vercel.app/) |
 
 ---
 
@@ -97,11 +97,12 @@ pnpm build
 
 ---
 
-## Vercel 모노리포 배포 설정
+## Vercel 배포 설정 (`nuxt4-v1`)
 
-하나의 `vue-weather` 저장소에 여러 Vercel 프로젝트를 연결해 버전별로 독립 배포할 수 있습니다.
+현재 프로덕션 배포는 **`nuxt4-v1`**만 유지합니다 ([https://nuxt4-weather.vercel.app/](https://nuxt4-weather.vercel.app/)).
 
-1. 각 Vercel 프로젝트의 **Settings → Git**에서 `vue-weather` 저장소 연결
-2. **Settings → Build and Deployment → Root Directory**를 해당 앱 디렉토리(`v1`, `v2`, `v3`, `nuxt4-v1`)로 지정
-3. **Settings → Environment Variables**에 각 버전에 맞는 OpenWeatherMap API 키 등록
-4. **Settings → Git → Ignored Build Step**을 `Automatic`으로 유지해 변경된 디렉토리만 재배포되도록 관리
+1. Vercel 프로젝트의 **Settings → Git**에서 `vue-weather` 저장소 연결
+2. **Settings → Build and Deployment → Root Directory**를 `nuxt4-v1`로 지정
+3. **Settings → Environment Variables**에 `OPEN_WEATHER_API_KEY`, `OPEN_WEATHER_API_URL` 등록
+4. **Settings → Git → Ignored Build Step**을 `Automatic`으로 유지해 `nuxt4-v1` 변경 시에만 재배포되도록 관리
+

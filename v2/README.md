@@ -5,8 +5,7 @@
 > ### Weather app 소개 <br/>
 > Vue.js, Vuex, Vue-router, ApexChart.js, Axios, Webpack, Babel, HTML5, CSS3, SCSS
 > - Owner & Maintainer
-> - github. [https://github.com/katanazero86/vue-weather-v2](https://github.com/katanazero86/vue-weather-v2)
-> - vue-cli 를 사용하여 프로젝트 생성, OpenWeatherMap API 연동하여 날씨 웹앱 제작 및 Heroku 배포
+> - vue-cli 를 사용하여 프로젝트 생성, OpenWeatherMap API 연동하여 날씨 웹앱 제작
 > - 원하는 도시를 선택하면, openWeatherMap 서비스(https://openweathermap.org/api) 에서 날씨를 조회 후 표시해줍니다. 날씨는 현재날씨와 시간별 날씨예보(4일치) 정보를 조회합니다.
 
 ---
@@ -24,14 +23,6 @@
 > dev : npm run serve
 > build : npm run build
 > ```
-
----
-
-> ### project 배포(deploy) <br/>
-> - https://www.heroku.com/ - 헤로쿠 클라우드 플랫폼을 이용하여 배포
-> - 헤로쿠 배포를 위한 express 서버 모듈 설치 및 server.js 작성
-> - 헤로쿠가 서버를 실행할 수 있도록, package.json 스크립트 추가("start": "node server.js")
-> - https://zero86.herokuapp.com
 
 ---
 

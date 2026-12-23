@@ -5,7 +5,6 @@
 > ### Weather app 소개 <br/>
 > Vue.js, Pinia, Vue-router, ApexChart.js, TypeScript, HTML5, CSS3, Vite, SCSS
 - Owner & Maintainer
-- github. [https://github.com/katanazero86/vue-weather-v3](https://github.com/katanazero86/vue-weather-v3)
 - Vite 를 이용하여 프로젝트 생성(Node.js >= 12.0.0) : https://vitejs.dev/
 - 원하는 도시를 선택하면, openweathermap 서비스(https://openweathermap.org/api) 에서 날씨를 조회 후 표시 합니다.
 - 사용 API : 5 Day / 3 Hour Forecast, Current Weather Data
@@ -19,12 +18,6 @@
 > dev : npm run dev
 > build : npm run build
 > ```
-
----
-
-> ### project 배포(deploy) <br/>
-> - https://vercel.com/ - 버셀을 이용하여 배포
-> - https://vue-weather-v3.vercel.app/
 
 ---
 
@@ -59,5 +52,4 @@
 @tanstack/vue-query 패키지 추가 및 main.js 내에 VueQueryPlugin 초기화   
 package.json dependencies 최신화   
 pages 내에 About.vue 컴포넌트 삭제   
-WeatherIndex 컴포넌트내에 API 로직 @tanstack/vue-query 로 변경   
-vercel 배포로 변경
+WeatherIndex 컴포넌트내에 API 로직 @tanstack/vue-query 로 변경
