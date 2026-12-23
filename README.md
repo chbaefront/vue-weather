@@ -106,3 +106,18 @@ pnpm build
 3. **Settings → Environment Variables**에 `OPEN_WEATHER_API_KEY`, `OPEN_WEATHER_API_URL` 등록
 4. **Settings → Git → Ignored Build Step**을 `Automatic`으로 유지해 `nuxt4-v1` 변경 시에만 재배포되도록 관리
 
+---
+
+## 변경 이력 (Changelog)
+
+### 2026-12-23
+* **모노리포 통합:** 기존 개별 저장소(`vue-weather`, `vue-weather-v2`, `vue-weather-v3`, `nuxt4-weather`)를 `git subtree`로 커밋 히스토리를 유지한 채 단일 `vue-weather` 저장소(`v1/`, `v2/`, `v3/`, `nuxt4-v1/`)로 통합
+* **로컬 실행 및 Node 22 빌드 호환성 수정:**
+  * `v2`: Node 22 / Python 3 환경에서 빌드 실패하던 `node-sass`를 Dart Sass(`sass@^1.32.13`)로 교체하고 누락된 `regenerator-runtime` 추가
+  * `v3`: `apexcharts` 버전 충돌(`apexcharts/ssr` import 에러) 해결을 위해 `vue3-apexcharts` 버전을 `1.4.4`로 고정
+  * 4개 프로젝트(`v1`, `v2`, `v3`, `nuxt4-v1`) 모두 로컬 개발 서버 기동 및 프로덕션 빌드 정상 동작 검증
+* **개인정보 및 문서 정리:**
+  * `v1` 내 구 프로필 정보(`Intro.vue`) 및 `Made by phpbae` 문구 삭제
+  * 구버전(`v1`, `v2`, `v3`)의 기존 배포 링크(Heroku, 구 Vercel) 정리 및 프로덕션 배포 대상을 `nuxt4-v1` 단일로 통합
+  * 루트 `README.md` 및 `.gitignore` 작성
+
