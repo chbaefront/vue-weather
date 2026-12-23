@@ -9,6 +9,8 @@ Vercel에 배포되어 있고, GitHub Actions로 CI 이후 자동 배포되도�
 
 - 배포 주소: https://nuxt4-v1.vercel.app/
 
+> **참고:** `vue-weather` 모노리포로 저장소를 통합하면서 `nuxt4-v1/.github/workflows/`의 기존 GitHub Actions 워크플로우는 동작하지 않습니다.
+
 - 주요 설정
   - CI: GitHub Actions
   - 배포: Vercel (CI 이후 자동 배포)

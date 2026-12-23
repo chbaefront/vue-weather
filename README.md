@@ -141,6 +141,8 @@ pnpm build
 3. **Settings → Environment Variables**에 `OPEN_WEATHER_API_KEY`, `OPEN_WEATHER_API_URL` 등록
 4. **Settings → Git → Ignored Build Step**을 `Automatic`으로 유지해 `nuxt4-v1` 변경 시에만 재배포되도록 관리
 
+> **참고:** 저장소 통합(모노리포 전환) 이후 `nuxt4-v1/.github/workflows/`에 있던 기존 GitHub Actions 워크플로우는 동작하지 않습니다.
+
 ---
 
 ## 변경 이력 (Changelog)
@@ -155,4 +157,5 @@ pnpm build
   * `v1` 내 구 프로필 정보(`Intro.vue`) 및 문구 삭제
   * 구버전(`v1`, `v2`, `v3`)의 기존 배포 링크(Heroku, 구 Vercel) 정리 및 프로덕션 배포 대상을 `nuxt4-v1` 단일로 통합
   * 루트 `README.md` 및 `.gitignore` 작성
+  * 저장소 통합에 따라 `nuxt4-v1`의 기존 GitHub Actions 워크플로우 미동작 안내 추가
 
