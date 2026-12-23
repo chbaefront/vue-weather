@@ -16,6 +16,30 @@ Vue 2 초기 버전부터 Vue 3(Vite), Nuxt 4까지 이어져 온 **OpenWeatherM
 
 ---
 
+## 스크린샷 (v1 → nuxt4-v1)
+
+### 1. `v1` — Vue 2.5 + Vuetify 1 + Webpack 3
+> 현재 날씨 조회, 도시 선택, GPS 내 위치 날씨 조회
+
+![v1 screenshot](./docs/screenshots/v1.png)
+
+### 2. `v2` — Vue 2.6 + Vue CLI 3 + Vuex + ApexCharts
+> 5일/3시간 예보 카드 및 ApexCharts 시각화 도입
+
+![v2 screenshot](./docs/screenshots/v2.png)
+
+### 3. `v3` — Vue 3 + TypeScript + Vite + Pinia + TanStack Vue Query
+> Composition API, Pinia, TanStack Vue Query 및 다크모드/테마 적용
+
+![v3 screenshot](./docs/screenshots/v3.png)
+
+### 4. `nuxt4-v1` — Nuxt 4 + Vue 3.5 + Tailwind CSS 4 + Playwright
+> Nuxt 4 SSR/API 라우트, Tailwind CSS 4, 5일 예보 및 풍속 차트
+
+![nuxt4-v1 screenshot](./docs/screenshots/nuxt4-v1.png)
+
+---
+
 ## 디렉토리 구조
 
 ```text
@@ -99,7 +123,7 @@ pnpm build
 
 ## Vercel 배포 설정 (`nuxt4-v1`)
 
-현재 프로덕션 배포는 **`nuxt4-v1`**만 유지합니다 ([https://nuxt4-weather.vercel.app/](https://nuxt4-weather.vercel.app/)).
+현재 프로덕션 배포는 `nuxt4-v1`만 유지합니다 ([https://nuxt4-weather.vercel.app/](https://nuxt4-weather.vercel.app/)).
 
 1. Vercel 프로젝트의 **Settings → Git**에서 `vue-weather` 저장소 연결
 2. **Settings → Build and Deployment → Root Directory**를 `nuxt4-v1`로 지정
