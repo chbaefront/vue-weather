@@ -7,18 +7,18 @@ Vue 2 초기 버전부터 Vue 3(Vite), Nuxt 4까지 이어져 온 **OpenWeatherM
 
 ## 프로젝트 구성 (Evolution)
 
-| 디렉토리 | 기존 저장소 | 주요 기술 스택 | 패키지 매니저 | 배포 |
-| :--- | :--- | :--- | :---: | :---: |
-| [`v1/`](./v1) | `vue-weather` | Vue 2.5, Vuetify 1, Vuex 3, Vue Router 3, Webpack 3, Express | `npm` | 아카이브 |
-| [`v2/`](./v2) | `vue-weather-v2` | Vue 2.6, Vue CLI 3, Vuex 3, Vue Router 3, ApexCharts, Sass | `npm` | 아카이브 |
-| [`v3/`](./v3) | `vue-weather-v3` | Vue 3.2, TypeScript, Vite 4, Pinia, TanStack Vue Query, ApexCharts | `npm` | 아카이브 |
-| [`nuxt4-v1/`](./nuxt4-v1) | `nuxt4-weather` | Nuxt 4.2, Vue 3.5, Tailwind CSS 4, ApexCharts, Playwright | `pnpm` | [Vercel](https://nuxt4-v1.vercel.app/) |
+| 디렉토리 | 프레임워크 / 빌드 | 상태 관리 / 데이터 | UI / 차트 / 기타 | 패키지 | 배포 |
+| :--- | :--- | :--- | :--- | :---: | :---: |
+| [`v1/`](./v1) | Vue 2.5, Vue CLI 2 (Webpack 3) | Vuex 3, Vue Router 3, Axios | Vuetify 1, Moment.js, vue-icon | `npm` | 아카이브 |
+| [`v2/`](./v2) | Vue 2.6, Vue CLI 3 (Webpack 4) | Vuex 3, Vue Router 3, Axios | SCSS, ApexCharts, Moment.js, FontAwesome | `npm` | 아카이브 |
+| [`v3/`](./v3) | Vue 3.2, Vite 4, TypeScript | Pinia, Vue Router 4, TanStack Vue Query, Axios | SCSS, ApexCharts, Day.js | `npm` | 아카이브 |
+| [`nuxt4-v1/`](./nuxt4-v1) | Nuxt 4.2 (Vue 3.5), Vite 7, TypeScript | Nuxt Composables, Nitro Server API | Tailwind CSS 4, ApexCharts, Day.js, Playwright | `pnpm` | [Vercel](https://nuxt4-v1.vercel.app/) |
 
 ---
 
 ## 스크린샷 (v1 → nuxt4-v1)
 
-### 1. `v1` — Vue 2.5 + Vuetify 1 + Webpack 3
+### 1. `v1` — Vue 2.5 + Vue CLI 2 (Webpack 3) + Vuetify 1
 > 현재 날씨 조회, 도시 선택, GPS 내 위치 날씨 조회
 
 ![v1 screenshot](./docs/screenshots/v1.png)
@@ -45,10 +45,12 @@ Vue 2 초기 버전부터 Vue 3(Vite), Nuxt 4까지 이어져 온 **OpenWeatherM
 ```text
 vue-weather/
 ├── README.md
-├── v1/          # Vue 2 + Webpack 3
-├── v2/          # Vue 2 + Vue CLI 3
-├── v3/          # Vue 3 + Vite + TypeScript
-└── nuxt4-v1/    # Nuxt 4 + Tailwind CSS 4
+├── docs/
+│   └── screenshots/   # 버전별 실행 스크린샷
+├── v1/                # Vue 2.5 + Vue CLI 2 (Webpack 3)
+├── v2/                # Vue 2.6 + Vue CLI 3 (Webpack 4)
+├── v3/                # Vue 3.2 + Vite 4 + TypeScript
+└── nuxt4-v1/          # Nuxt 4.2 + Vite 7 + Tailwind CSS 4
 ```
 
 ---
@@ -79,7 +81,7 @@ OPEN_WEATHER_API_KEY=your_openweather_api_key
 
 ## 로컬 실행 및 빌드 (Node 22 기준)
 
-### `v1` (Vue 2 + Webpack 3)
+### `v1` (Vue 2.5 + Vue CLI 2 / Webpack 3)
 ```bash
 cd v1
 npm install --legacy-peer-deps --ignore-scripts
