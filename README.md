@@ -117,7 +117,7 @@ pnpm build
   * `v3`: `apexcharts` 버전 충돌(`apexcharts/ssr` import 에러) 해결을 위해 `vue3-apexcharts` 버전을 `1.4.4`로 고정
   * 4개 프로젝트(`v1`, `v2`, `v3`, `nuxt4-v1`) 모두 로컬 개발 서버 기동 및 프로덕션 빌드 정상 동작 검증
 * **개인정보 및 문서 정리:**
-  * `v1` 내 구 프로필 정보(`Intro.vue`) 및 `Made by phpbae` 문구 삭제
+  * `v1` 내 구 프로필 정보(`Intro.vue`) 및 문구 삭제
   * 구버전(`v1`, `v2`, `v3`)의 기존 배포 링크(Heroku, 구 Vercel) 정리 및 프로덕션 배포 대상을 `nuxt4-v1` 단일로 통합
   * 루트 `README.md` 및 `.gitignore` 작성
 
